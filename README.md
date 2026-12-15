@@ -54,8 +54,9 @@ its own `latest.json` in its download repo; never create or edit one here.
   `ic_launcher_foreground.xml` / `ic_launcher_background.xml`.
 - `icon.png` — Kable's real app icon, copied from the Kable repo's
   `assets/kable_icon_512.png`.
-- `tvremote-icon.svg` — TV Remote's app mark, copied from tvRemote's
-  `download-site/favicon.svg` (also the install page's mark).
+- `tvremote-icon.svg` — TV Remote's app mark: a hand-drawn bow and three
+  coral Wi-Fi arcs on a sky-blue tile, copied from tvRemote's
+  `assets/tvremote.svg` / `download-site/favicon.svg`.
 - `favicon.svg` / `favicon.png` — the site's own teal rounded square with the
   dark swap-arrows mark, not an app icon. Used by `index.html` and `404.html`.
 
