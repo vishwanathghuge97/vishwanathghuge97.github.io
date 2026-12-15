@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TV Remote">
+  <rect width="128" height="128" rx="28" fill="#202226"/>
+  <g transform="rotate(16 64 64)">
+    <rect x="38" y="46" width="8" height="30" rx="4" fill="#8b9bb0"/>
+    <rect x="42" y="16" width="44" height="96" rx="17" fill="#2B2E33" stroke="#8AB4F8" stroke-width="1.5"/>
+    <circle cx="64" cy="33" r="6.5" fill="#ef4444"/>
+    <circle cx="64" cy="63" r="14" fill="none" stroke="#C4C7C5" stroke-width="5"/>
+    <circle cx="64" cy="63" r="4.5" fill="#C4C7C5"/>
+    <rect x="50.5" y="86.5" width="9" height="9" rx="3" fill="#8AB4F8"/>
+    <rect x="68.5" y="86.5" width="9" height="9" rx="3" fill="#C4C7C5"/>
+    <rect x="50.5" y="98.5" width="9" height="9" rx="3" fill="#C4C7C5"/>
+    <rect x="68.5" y="98.5" width="9" height="9" rx="3" fill="#C4C7C5"/>
+  </g>
+</svg>
